@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400..700;1,400..700&display=swap');
+
+@theme {
+    --color-bg-main: #111827;
+    --color-second-bg: #020617;
+    --color-text-primary: #F8FAFC;
+    --color-text-secondary: #9CA3AF;
+    --color-main: #EAB308;
+}
+
+:root{
+    --bg-color: #111827;
+    --second-bg-color: #020617;
+    --text-color: #F8FAFC;
+    --second-text-color: #9CA3AF;
+    --main-color: #EAB308;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+*{
+    box-sizing: border-box;
+    font-family: "Gelasio", serif;
+}
